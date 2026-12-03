@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Truffle build output
+build/
+
+# Secrets (mnemonics, API keys)
+.env
+.secret
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
